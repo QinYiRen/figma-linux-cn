@@ -1,0 +1,15 @@
+node_modules
+.cache
+.env
+*.log
+dist
+gpg
+gui
+build
+*.deb
+*.bak
+Figma-app*
+snap/parts
+snap/prime
+snap/snap
+snap/stage
